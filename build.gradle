@@ -39,12 +39,12 @@ dependencies {
 
 	implementation "io.micronaut:micronaut-runtime"
 	implementation "jakarta.annotation:jakarta.annotation-api"
-	implementation "io.micronaut.openapi:micronaut-openapi:6.16.0"
 	implementation "io.swagger.core.v3:swagger-core:2.2.31"
 	implementation "io.swagger.core.v3:swagger-annotations:2.2.31"
 //	implementation "io.swagger.core.v3:swagger-ui"
 	implementation "io.micronaut.validation:micronaut-validation"
 	annotationProcessor "io.micronaut.openapi:micronaut-openapi:6.16.0"
+	compileOnly "io.micronaut.openapi:micronaut-openapi-annotations"
 
 	implementation 'org.slf4j:slf4j-api:2.0.12'
 	runtimeOnly 'ch.qos.logback:logback-classic:1.5.7'
@@ -72,7 +72,7 @@ dependencies {
 //		exclude group: "io.micronaut.serde", module: "micronaut-serde-api"
 	}
 	// S3 compatible (for Ceph RGW)
-	implementation("io.micronaut.objectstorage:micronaut-object-storage-aws")
+//	implementation("io.micronaut.objectstorage:micronaut-object-storage-aws")
 	// Local for testing
 	implementation("io.micronaut.objectstorage:micronaut-object-storage-local")
 

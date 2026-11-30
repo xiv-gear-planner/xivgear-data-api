@@ -35,14 +35,14 @@ class FullData implements Serializable {
 	private transient List<Item> items
 
 	FullData(List<GameVersion> versions,
-			List<BaseParam> baseParams,
-			List<ItemBase> itemBases,
-			List<ItemLevel> itemLevels,
-			List<ClassJob> jobs,
-			List<Materia> materia,
-			List<Food> food,
-			List<Food> medicines,
-			Set<Integer> itemsWithRecipes) {
+			 List<BaseParam> baseParams,
+			 List<ItemBase> itemBases,
+			 List<ItemLevel> itemLevels,
+			 List<ClassJob> jobs,
+			 List<Materia> materia,
+			 List<Food> food,
+			 List<Food> medicines,
+			 Set<Integer> itemsWithRecipes) {
 		this.versions = Collections.unmodifiableList(versions)
 		this.baseParams = Collections.unmodifiableList(baseParams)
 		this.itemBases = Collections.unmodifiableList(itemBases)
