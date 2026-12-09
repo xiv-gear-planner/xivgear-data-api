@@ -1,7 +1,7 @@
 plugins {
 	id 'groovy'
-	id 'io.micronaut.application' version '4.6.1'
-	id 'io.micronaut.openapi' version '4.6.1'
+	id 'io.micronaut.application' version '5.1.0'
+	id 'io.micronaut.openapi' version '5.1.0'
 }
 
 group = 'app.xivgear'
@@ -51,7 +51,6 @@ dependencies {
 
 	// Jackson JSON support
 	implementation "io.micronaut:micronaut-jackson-databind"
-	implementation "com.fasterxml.jackson.datatype:jackson-datatype-jdk8"
 
 	// For dependency injection
 	implementation "io.micronaut:micronaut-inject"
@@ -76,7 +75,6 @@ dependencies {
 	// Local for testing
 	implementation("io.micronaut.objectstorage:micronaut-object-storage-local")
 
-	testImplementation "io.micronaut.test:micronaut-test-junit5:1.1.5"
 	testImplementation "io.micronaut:micronaut-inject-groovy"
 	testImplementation "io.micronaut:micronaut-http-client"
 
