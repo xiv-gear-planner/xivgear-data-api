@@ -22,8 +22,8 @@ jobs:
 
       - uses: actions/setup-java@v4
         with:
-          java-version: '21'
-          distribution: 'oracle'
+          java-version: '25'
+          distribution: 'temurin'
 
       - name: Chmod
         run: chmod +x gradlew
