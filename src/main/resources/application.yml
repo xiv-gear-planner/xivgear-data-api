@@ -4,6 +4,13 @@ micronaut:
   server:
     cors:
       enabled: true
+      configurations:
+        xivgear:
+          allowed-origins:
+            - https://xivgear.app
+          allowed-origins-regex: '^https://([A-Za-z0-9-]+\.)+xivgear\.app$'
+
+  error-response-include-message: never
   openapi:
     enabled: true
   swagger:
@@ -42,6 +49,9 @@ micronaut:
     export:
       prometheus:
         enabled: true
+
+jackson:
+  serialization-inclusion: ALWAYS
 
 endpoints:
   all:

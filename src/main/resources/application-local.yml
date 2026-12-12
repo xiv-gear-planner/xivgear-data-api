@@ -1,0 +1,8 @@
+micronaut:
+  server:
+    cors:
+      localhost-pass-through: true
+      configurations:
+        xivgear:
+          allowed-origins:
+            - '*'
