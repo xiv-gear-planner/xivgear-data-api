@@ -28,10 +28,6 @@ micronaut:
 
   object-storage:
     default-bucket: ${OBJECT_STORAGE_BUCKET_NAME:xivgear-data}
-    local:
-      default:
-        enabled: true
-        path: ${LOCAL_STORAGE_DIR:persistence}
 
   metrics:
     enabled: true

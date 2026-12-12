@@ -6,3 +6,8 @@ micronaut:
         xivgear:
           allowed-origins:
             - '*'
+  object-storage:
+    local:
+      default:
+        enabled: true
+        path: ${LOCAL_STORAGE_DIR:persistence}
