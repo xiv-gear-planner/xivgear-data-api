@@ -6,6 +6,7 @@ micronaut:
         xivgear:
           allowed-origins:
             - '*'
+    error-response-include-message: always
   object-storage:
     local:
       default:
