@@ -8,7 +8,7 @@ micronaut:
         xivgear:
           allowed-origins:
             - https://xivgear.app
-          allowed-origins-regex: '^https://([A-Za-z0-9-]+\.)+xivgear\.app$'
+          allowed-origins-regex: '^(https://([A-Za-z0-9-]+\.)+xivgear\.app|https?://localhost(:[0-9]+)?)$'
 
   openapi:
     enabled: true
