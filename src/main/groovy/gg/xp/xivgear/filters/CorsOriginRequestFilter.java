@@ -1,4 +1,4 @@
-package gg.xp;
+package gg.xp.xivgear.filters;
 
 import io.micronaut.context.annotation.Context;
 import io.micronaut.core.async.publisher.Publishers;

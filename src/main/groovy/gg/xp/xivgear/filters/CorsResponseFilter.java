@@ -1,4 +1,4 @@
-package gg.xp;
+package gg.xp.xivgear.filters;
 
 import io.micronaut.core.order.Ordered;
 import io.micronaut.http.HttpHeaders;
